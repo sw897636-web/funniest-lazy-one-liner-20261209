@@ -9,9 +9,8 @@ Standard library only; fully deterministic.
 import os
 
 JOKE = (
-    "I spent six hours automating a five-minute chore so I'd never have to "
-    "do it again, and now I spend the five minutes it saves me every day "
-    "just sitting here watching it work."
+    "I finally built an AI that does my chores exactly the way I would, "
+    "so it's starting tomorrow."
 )
 
 
@@ -23,7 +22,7 @@ def main() -> None:
     os.makedirs(out_dir, exist_ok=True)
     path = os.path.join(out_dir, "entry.txt")
     with open(path, "w", encoding="utf-8") as f:
-        f.write(JOKE + "\n")
+        f.write(JOKE)
 
 
 if __name__ == "__main__":
